@@ -229,7 +229,7 @@ def round_for_output(frame):
     """
     out = frame.copy()
     for col in out.select_dtypes(include=[np.number]).columns:
-        out[col] = out[col].round(4 if col in report_spec.HIGH_PRECISION_COLUMNS else 2)
+        out[col] = out[col].round(4 if col in report_spec.HIGH_PRECISION_COLUMNS else 4)
     return out
 
 

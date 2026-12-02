@@ -9,7 +9,7 @@ Expected files in data/gis/ (produced by convert_shapefiles_to_geojson.py):
     data/gis/New_Hampshire_Political_Boundaries.geojson   (town boundaries; field "name")
     data/gis/RPC_s_Regional_Planning_Commissions.geojson  (county/RPC boundaries; field "NAME")
     data/gis/SADES_Stream_Crossings_2021.geojson          (SADES crossing points; field "SADES_ID")
-    data/gis/HUC12_NH_Clipped.geojson                     (HUC12 watersheds; field "HU_12_NAME")
+    data/gis/HUC12_NH_Clipped.geojson                     (HUC12 watersheds; fields "HUC_12", "HU_12_NAME")
 
 These are loaded with geopandas (still required for the spatial join / "within"
 predicate), but reading pre-trimmed GeoJSON is much lighter on memory than

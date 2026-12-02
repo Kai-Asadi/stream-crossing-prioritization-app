@@ -117,14 +117,14 @@ Note: the repository `.gitignore` ignores `*.csv` and `data/input/*`. The demo d
 
 ## Preparing GIS data
 
-The web app reads four GeoJSON layers from `data/gis/`, all in EPSG:4326, each trimmed to a single identifier column plus geometry:
+The web app reads four GeoJSON layers from `data/gis/`, all in EPSG:4326, each trimmed to its identifier columns plus geometry:
 
 | Layer file | Identifier field | Purpose |
 | --- | --- | --- |
 | `New_Hampshire_Political_Boundaries.geojson` | `name` | town boundaries |
 | `RPC_s_Regional_Planning_Commissions.geojson` | `NAME` | RPC/county boundaries |
 | `SADES_Stream_Crossings_2021.geojson` | `SADES_ID` | crossing point locations |
-| `HUC12_NH_Clipped.geojson` | `HU_12_NAME` | HUC12 watersheds |
+| `HUC12_NH_Clipped.geojson` | `HUC_12`, `HU_12_NAME` | HUC12 watersheds |
 
 If the GeoJSON files are absent, the app still runs: region filtering and the map layer are disabled, and a notice is shown.
 
