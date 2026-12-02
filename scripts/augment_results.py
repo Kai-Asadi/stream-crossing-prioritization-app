@@ -104,8 +104,6 @@ def main():
     # crossings_ec.csv starts with a byte order mark. "utf-8-sig" removes it so
     # that the first column name is "SADES_ID" and not "\ufeffSADES_ID".
     ec = pd.read_csv(EC_PATH, encoding="utf-8-sig")
-    # Change "EC-01" to "EC_01" so that the names are valid identifiers in other tools.
-    ec.columns = ec.columns.str.replace("-", "_")
 
     problems = find_id_problems(results, points, ec)
     if problems:
