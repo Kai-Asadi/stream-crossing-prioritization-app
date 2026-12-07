@@ -8,6 +8,8 @@ data/gis/SADES_Stream_Crossings_2021.geojson to get their locations. Then writes
 each layer below to data/output/gis/ as GeoJSON with the same fields and only the
 polygons that intersect at least one of those crossings:
 
+    NH_Watershed_Boundaries_(HUC8).geojson       -> NHSCI_SCPT_HUC8.geojson
+    Sub_Watersheds_-_HUC_10.geojson              -> NHSCI_SCPT_HUC10.geojson
     HUC12_NH_Clipped.geojson                     -> NHSCI_SCPT_HUC12.geojson
     New_Hampshire_Political_Boundaries.geojson   -> NHSCI_SCPT_TOWN.geojson
     RPC_s_Regional_Planning_Commissions.geojson  -> NHSCI_SCPT_RPC.geojson
@@ -32,6 +34,8 @@ OUTPUT_DIR = REPO_ROOT / "data" / "output" / "gis"
 
 # Each entry is (source file in data/gis/, output file in data/output/gis/).
 LAYERS = [
+    ("NH_Watershed_Boundaries_(HUC8).geojson", "NHSCI_SCPT_HUC8.geojson"),
+    ("Sub_Watersheds_-_HUC_10.geojson", "NHSCI_SCPT_HUC10.geojson"),
     ("HUC12_NH_Clipped.geojson", "NHSCI_SCPT_HUC12.geojson"),
     ("New_Hampshire_Political_Boundaries.geojson", "NHSCI_SCPT_TOWN.geojson"),
     ("RPC_s_Regional_Planning_Commissions.geojson", "NHSCI_SCPT_RPC.geojson"),
